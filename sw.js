@@ -1,5 +1,5 @@
 const CACHE_NAME = 'kurttepe-kavram-lgs-v10';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './assets/tailwind.css', './assets/chart.umd.min.js', './assets/lucide.min.js', './assets/pdf.min.mjs', './assets/pdf.worker.min.mjs'];
 
 self.addEventListener('install', event => {
   event.waitUntil(

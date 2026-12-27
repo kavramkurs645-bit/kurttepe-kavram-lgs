@@ -1,0 +1,29 @@
+{
+  "name": "kurttepe-site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sw.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kavramkurs645-bit/kurttepe-kavram-lgs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kavramkurs645-bit/kurttepe-kavram-lgs/issues"
+  },
+  "homepage": "https://github.com/kavramkurs645-bit/kurttepe-kavram-lgs#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.1",
+    "lucide": "^0.460.0",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
