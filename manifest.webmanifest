@@ -1,0 +1,25 @@
+{
+  "name": "Adana Kurttepe Kavram — LGS Sistemi",
+  "short_name": "Kurttepe LGS",
+  "description": "8. Sınıf LGS Deneme, Çalışma Kağıdı ve Net Takip Uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

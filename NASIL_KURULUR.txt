@@ -1,0 +1,14 @@
+ADANA KURTTEPE KAVRAM — LGS UYGULAMASI KURULUM REHBERİ
+
+1. BİLGİSAYARDA (WINDOWS / MAC) UYGULAMA OLARAK ÇALIŞTIRMA
+- İndirdiğiniz ZIP dosyasını bir klasöre çıkarın.
+- Windows kullanıyorsanız "Kurttepe_LGS_Baslat.bat" dosyasına çift tıklayın.
+  (Adres çubuğu olmadan gerçek masaüstü uygulama penceresi olarak açılır; Chrome/Edge üzerinden "Yükle" diyerek masaüstünüze kalıcı uygulama olarak da kurabilirsiniz.)
+- Mac kullanıyorsanız "Kurttepe_LGS_Baslat.command" dosyasına çift tıklayın.
+
+2. TELEFONA (ANDROID / IPHONE) UYGULAMA OLARAK KURMA
+- Android ve iPhone cihazlar güvenlik gereği doğrudan yerel dosyadan (.html) değil, bir HTTPS adresi üzerinden uygulama (PWA) kurulumuna izin verir.
+- Bu klasörü ücretsiz bir statik barındırma servisine (ör. Netlify Drop: app.netlify.com/drop veya GitHub Pages) sürükleyip bıraktığınızda size özel bir link oluşur.
+- Oluşan linki telefonunuzda açıp Chrome'dan "Uygulamayı Yükle" veya Safari'den "Paylaş > Ana Ekrana Ekle" dediğinizde telefonunuza ikonlu, tam ekran uygulama olarak kurulur.
+
+Not: Doğrudan tarayıcıda açmak isterseniz "index.html" dosyasına çift tıklamanız yeterlidir.
